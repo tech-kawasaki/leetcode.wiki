@@ -8,10 +8,11 @@
 - [x] [グラフ](https://github.com/tech-kawasaki/leetcode/wiki/%E3%82%B0%E3%83%A9%E3%83%95)
 
 ## アルゴリズム
-- [ ] [探索]()
-- [ ] [ソート]()
-- [ ] [ビット操作]()
-- [ ] [BFS・DFS]()
-- [ ] [再帰・分割統治法]()
+- [x] [探索](https://github.com/tech-kawasaki/leetcode/wiki/%E6%8E%A2%E7%B4%A2)
+- [x] [ソート](https://github.com/tech-kawasaki/leetcode/wiki/%E3%82%BD%E3%83%BC%E3%83%88)
+- [x] [ビット操作](https://github.com/tech-kawasaki/leetcode/wiki/%E3%83%93%E3%83%83%E3%83%88%E6%93%8D%E4%BD%9C)
+- [ ] [ブルートフォース]()
+- [ ] [分割統治法]()
 - [ ] [動的計画法]()
-
+- [ ] [貪欲方]()
+- [ ] [バックトラッキング]（）
